@@ -1,6 +1,8 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
+minimumReleaseAgeExclude:
+  - lint-staged@17.7.0
 overrides:
   markdown-it: ^14.3.3
   vite: ^8.2.4

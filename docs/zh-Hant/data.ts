@@ -50,6 +50,13 @@ export const NAV_DATA: NavData[] = [
     title: '圖形配置工具',
     items: [
       {
+        icon: 'https://avatars.githubusercontent.com/oodzchen',
+        title: '裘鐘',
+        desc: '跨平臺 Rime 圖形化配置管理工具',
+        link: 'https://github.com/oodzchen/rime-desktop',
+        platform: ['Windows', 'macOS', 'Linux'],
+      },
+      {
         icon: 'https://avatars.githubusercontent.com/neolee',
         title: 'SCT',
         desc: '鼠鬚管 (Squirrel) 配置工具',
